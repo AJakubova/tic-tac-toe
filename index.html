@@ -12,9 +12,27 @@
 <body>
   <main>
     <h1>TIC TAC TOE</h1>
+
+    <div id="difficulty" role="group" aria-label="Schwierigkeit">
+      <button class="level" data-level="easy">Leicht</button>
+      <button class="level" data-level="medium">Mittel</button>
+      <button class="level" data-level="hard">Unschlagbar</button>
+    </div>
+
+    <div id="scoreboard">
+      <div class="score"><span>DU</span><strong id="score-player">0</strong></div>
+      <div class="score"><span>UNENTSCH.</span><strong id="score-draw">0</strong></div>
+      <div class="score"><span>PC</span><strong id="score-computer">0</strong></div>
+    </div>
+
     <p id="status">Du bist dran (X)</p>
     <div id="board" aria-label="Spielfeld"></div>
-    <button id="restart">Neues Spiel</button>
+
+    <div id="controls">
+      <button id="restart">Neues Spiel</button>
+      <button id="sound" class="small">Sound: AN</button>
+      <button id="reset-score" class="small">Punkte löschen</button>
+    </div>
   </main>
   <script src="script.js"></script>
 </body>

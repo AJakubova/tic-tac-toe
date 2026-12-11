@@ -25,6 +25,61 @@ h1 {
   margin-bottom: 24px;
 }
 
+#difficulty {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-bottom: 24px;
+}
+
+.level {
+  font-family: inherit;
+  font-size: 10px;
+  padding: 10px 12px;
+  background: #2d1b5e;
+  color: #f4f4f4;
+  border: 4px solid #6b5aa8;
+  cursor: pointer;
+}
+
+.level:hover {
+  border-color: #08d9d6;
+}
+
+.level.active {
+  background: #08d9d6;
+  color: #1a1033;
+  border-color: #fff;
+}
+
+#scoreboard {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.score {
+  min-width: 90px;
+  padding: 10px 8px;
+  background: #2d1b5e;
+  border: 4px solid #6b5aa8;
+  box-shadow: 4px 4px 0 #000;
+}
+
+.score span {
+  display: block;
+  font-size: 8px;
+  color: #b9aee0;
+  margin-bottom: 8px;
+}
+
+.score strong {
+  font-size: 20px;
+  color: #ffe66d;
+}
+
 #status {
   font-size: 14px;
   min-height: 20px;
@@ -78,6 +133,13 @@ h1 {
   }
 }
 
+#controls {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
 #restart {
   font-family: inherit;
   font-size: 14px;
@@ -90,6 +152,26 @@ h1 {
 }
 
 #restart:active {
+  transform: translate(4px, 4px);
+  box-shadow: none;
+}
+
+.small {
+  font-family: inherit;
+  font-size: 10px;
+  padding: 12px 14px;
+  background: #2d1b5e;
+  color: #f4f4f4;
+  border: 4px solid #6b5aa8;
+  box-shadow: 4px 4px 0 #000;
+  cursor: pointer;
+}
+
+.small:hover {
+  border-color: #08d9d6;
+}
+
+.small:active {
   transform: translate(4px, 4px);
   box-shadow: none;
 }
